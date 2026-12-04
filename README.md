@@ -1,5 +1,5 @@
 <!-- HEADER SECTION -->
-<h1 align="center">🧠 Hossein | Developer Mode: <span style="color:#00ffff">ACTIVE</span> ⚙️</h1>
+<h1 align="center"> <span style="color:#00ffff">Hosseini-rtr</span> ⚙️</h1>
 <h3 align="center">🚀 Backend | 🧠 AI | 💡 Innovation</h3>
 
 ---
